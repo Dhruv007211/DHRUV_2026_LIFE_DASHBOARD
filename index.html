@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>2026 – My Life Transformation Goals</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <h1>2026 – My Life Transformation Goals</h1>
+
+  <div class="top-row">
+    <!-- GOAL PROGRESS -->
+    <div class="goal-box">
+      <h3>How close am I to my 2026 goals?</h3>
+      <input type="range" id="goalSlider" min="0" max="100" value="0" disabled>
+      <div class="goal-progress">
+        <span id="goalPercent">0%</span>
+      </div>
+      <!-- RESET GOAL BUTTON -->
+      <button id="goalReset" style="margin-top:8px;width:100%;">Reset Goal</button>
+    </div>
+
+    <!-- GOALS LIST -->
+    <div class="goals-list">
+      <h3>My 2026 Goals</h3>
+      <ul>
+  <li>💼 Wealth Wizardry: Master Your Finances</li>
+  <li>💪 Body & Mind Mastery: Sculpt & Shine</li>
+  <li>🏍️ Freedom Ride: Claim Your Dream Bike</li>
+  <li>❤️ Heart & Home Harmony: Love & Family First</li>
+</ul>
+
+    </div>
+  </div>
+</header>
+
+<!-- ================= MAIN ================= -->
+<div class="main">
+
+<!-- ===== LEFT PANEL ===== -->
+<aside class="left">
+  <h2>Daily Habits</h2>
+
+  <div class="habits">
+    <label><input type="checkbox" id="water"> 💧 Water</label>
+    <label><input type="checkbox" id="gym"> 💪 Gym</label>
+    <label><input type="checkbox" id="study"> 📚 Study</label>
+    <label><input type="checkbox" id="coding"> 💻 Coding</label>
+    <label><input type="checkbox" id="diet"> 🥗 Diet</label>
+    <label><input type="checkbox" id="discipline"> 🧘 Discipline</label>
+    <label><input type="checkbox" id="screen"> 📱 Screen Control</label>
+  </div>
+
+  <p class="streak">🔥 Streak: <span id="streak">0</span> days</p>
+  <p id="perfect" class="perfect">🏆 Perfect Day</p>
+
+  <button id="resetBtn">Reset Today</button>
+</aside>
+
+<!-- ===== CENTER PANEL ===== -->
+<section class="center">
+
+  <div class="productivity">
+    <h2>Today’s Productivity</h2>
+    <h1 id="productivityValue">0%</h1>
+    <p id="message">Start strong 🔥</p>
+  </div>
+
+  <!-- CHARTS WITH LABELS -->
+  <div class="charts">
+
+    <div class="chart-box">
+      <canvas id="dailyChart"></canvas>
+      <p>📅 Daily</p>
+    </div>
+
+    <div class="chart-box">
+      <canvas id="weeklyChart"></canvas>
+      <p>📆 Weekly</p>
+    </div>
+
+    <div class="chart-box">
+      <canvas id="monthlyChart"></canvas>
+      <p>🗓️ Monthly</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== RIGHT PANEL ===== -->
+<aside class="right">
+  <h2 id="calTitle"></h2>
+
+  <div class="calendar">
+    <div class="week">
+      <span>Sun</span><span>Mon</span><span>Tue</span>
+      <span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+    </div>
+    <div id="days"></div>
+  </div>
+</aside>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
